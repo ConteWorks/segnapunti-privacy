@@ -3,22 +3,75 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Segnapunti</title>
+  <title>Privacy Policy – Segnapunti</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+    h1, h2 { color: #2c3e50; }
+    .lang-btn { margin: 10px 5px; padding: 5px 10px; cursor: pointer; border: 1px solid #2c3e50; background-color: #f5f5f5; }
+    .hidden { display: none; }
+  </style>
 </head>
 <body>
   <h1>Privacy Policy – Segnapunti</h1>
-  <p><strong>Ultimo aggiornamento:</strong> 29 Agosto 2025</p>
 
-  <h2>Raccolta e utilizzo delle informazioni</h2>
-  <ul>
-    <li>L’app non raccoglie né conserva dati personali identificativi (come nome, email, numero di telefono).</li>
-    <li>I punteggi e i nomi dei giocatori restano memorizzati solo sul dispositivo dell’utente.</li>
-    <li>L’app utilizza <strong>Google AdMob</strong> per mostrare annunci pubblicitari. AdMob può raccogliere dati anonimi relativi all’utilizzo dell’app e al dispositivo.</li>
-  </ul>
-  <p>Per maggiori informazioni: <a href="https://policies.google.com/privacy">Normativa sulla privacy di Google</a></p>
+  <!-- Pulsanti lingua -->
+  <div>
+    <button class="lang-btn" onclick="showLang('it')">Italiano</button>
+    <button class="lang-btn" onclick="showLang('en')">English</button>
+  </div>
 
-  <h2>Condivisione dei dati</h2>
-  <p>Nessun dato viene condiviso direttamente dallo sviluppatore. I dati raccolti da AdMob sono trattati da Google in conformità alle sue norme sulla privacy.</p>
+  <!-- Italiano -->
+  <div id="it">
+    <p><strong>Ultimo aggiornamento:</strong> 29 Agosto 2025</p>
 
+    <h2>Raccolta e utilizzo delle informazioni</h2>
+    <ul>
+      <li>L’app non raccoglie né conserva dati personali identificativi (come nome, email, numero di telefono).</li>
+      <li>I punteggi e i nomi dei giocatori restano memorizzati solo sul dispositivo dell’utente.</li>
+      <li>L’app utilizza <strong>Google AdMob</strong> per mostrare annunci pubblicitari. AdMob può raccogliere dati anonimi relativi all’utilizzo dell’app e al dispositivo.</li>
+    </ul>
+    <p>Per maggiori informazioni: <a href="https://policies.google.com/privacy">Normativa sulla privacy di Google</a></p>
+
+    <h2>Condivisione dei dati</h2>
+    <p>Nessun dato viene condiviso direttamente dallo sviluppatore. I dati raccolti da AdMob sono trattati da Google in conformità alle sue norme sulla privacy.</p>
+
+    <h2>Pubblico di destinazione</h2>
+    <p>L’app è destinata a un pubblico generale. Se l’utente è un minore, si raccomanda l’utilizzo sotto la supervisione di un adulto.</p>
+
+    <h2>Diritti dell’utente</h2>
+    <p>Gli utenti possono gestire le preferenze relative alla pubblicità personalizzata tramite le impostazioni del proprio dispositivo Android.</p>
+
+  </div>
+
+  <!-- English -->
+  <div id="en" class="hidden">
+    <p><strong>Last updated:</strong> August 29, 2025</p>
+
+    <h2>Information Collection and Use</h2>
+    <ul>
+      <li>The app does not collect or store personally identifiable information (such as name, email, or phone number).</li>
+      <li>Scores and player names are stored only on the user’s device.</li>
+      <li>The app uses <strong>Google AdMob</strong> to display ads. AdMob may collect anonymous data about app usage and device information.</li>
+    </ul>
+    <p>For more information: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+
+    <h2>Data Sharing</h2>
+    <p>No data is shared directly by the developer. Any data collected by AdMob is handled by Google in accordance with its privacy policies.</p>
+
+    <h2>Target Audience</h2>
+    <p>The app is intended for a general audience. Parental supervision is recommended if the user is a minor.</p>
+
+    <h2>User Rights</h2>
+    <p>Users can manage preferences for personalized ads through their Android device settings.</p>
+
+  </div>
+
+  <script>
+    function showLang(lang) {
+      document.getElementById('it').classList.toggle('hidden', lang !== 'it');
+      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+    }
+  </script>
 </body>
 </html>
+
